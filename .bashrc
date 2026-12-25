@@ -25,10 +25,6 @@ export PATH=$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:
 PATH=$HOME/flutter/bin:$HOME/go/bin:/usr/local/go/bin:$HOME/.local/bin:$PATH
 umask 022
 
-if [ -n "$WSL_DISTRO_NAME" ]; then
-    export BROWSER='/mnt/c/Windows/System32/rundll32.exe url.dll,FileProtocolHandler'
-fi
-
 if [ -f $HOME/.bashrc.local ]; then
     . $HOME/.bashrc.local
 fi
